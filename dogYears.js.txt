@@ -1,0 +1,23 @@
+//Here we are creating a variable named `myAge` and it is set to 20 
+const myAge = 20;//try ages of 2 or more with this formula.
+
+//earlyYears starts at 2 to represent the first two years of a dog’s life.
+let earlyYears = 2;
+earlyYears *= 10.5;
+
+//Later years represents the remaining age after calculating dog years corresponding to early years 
+let laterYears = myAge - 2;
+//multiplied by 4 to calculate dog years corresponding to later years 
+laterYears *= 4;
+
+console.log(`The early years are ${earlyYears}`);
+console.log(`The later years are ${laterYears}`);
+
+//Adding both the early years and later years gives total age in dog years 
+let myAgeInDogYears = earlyYears + laterYears;
+
+//To lowercase returns a string with all lowercase letters 
+let myName = 'Suhas'.toLowerCase(); 
+
+//Used this string interpolation to print the final output 
+console.log(`My name is ${myName}. I am ${myAge} years old in human years, which is ${myAgeInDogYears} years old in dog years.`);
